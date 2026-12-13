@@ -1,0 +1,30 @@
+{
+  "ALL_VERIFICATIONS": "PASS",
+  "upstream_check_sha256_verified": "6cf0f759f2a30acf83bdd483aeb760af7a91da1c1c9cbc71dd4d54ddf9926582",
+  "baseline_4_3_C_pinned": "0.283670",
+  "baseline_5_4_C_pinned": "0.200086",
+  "baseline_2_2_C_pinned": "0.219473",
+  "part_a_new_record_5_4": {
+    "C_pinned": "0.200088",
+    "C_50digit": "0.2000886476705735",
+    "max_order_residual": "1.000e-60",
+    "new_record": true,
+    "sha256": "a7e79fc2bf5b05ceaee95d6d45d6663e3e8f33e150da6f29d162cc4cab831639"
+  },
+  "part_bi_krawczyk_5_4": {
+    "certified_LB_exact": "400177295341/2000000000000",
+    "delta_upper": "4.936e-71",
+    "kappa_upper": "9.338e-34",
+    "contraction_margin_upper": "4.936e-21",
+    "zero_floats": true
+  },
+  "part_bii_upper_bounds": {
+    "5_4_visit_quadrature_exact": "4749/11000",
+    "5_4_visit_quadrature_upper_dec": "0.431728",
+    "5_4_visit_quadrature_improvement": "40.99%",
+    "4_3_stieltjes_exact": "(1 + 5*sqrt(13)) / 33",
+    "4_3_stieltjes_bracket": "(576598/1000000, 576599/1000000)",
+    "5_4_stieltjes_exact": "33703/55000",
+    "bonus_general_DIRK_5_4": "7253/1000"
+  }
+}

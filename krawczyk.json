@@ -1,0 +1,18 @@
+{
+  "status": "CERTIFIED_EXACT_EXISTENCE_ZERO_TOLERANCE",
+  "zero_floats_ast_verified": true,
+  "instance": "IMEX-SSP-5-4-K01",
+  "scale_digits": 85,
+  "box_radius_rho": "1e-50",
+  "krawczyk_delta_bound_upper": "4.936e-71",
+  "krawczyk_kappa_bound_upper": "9.338e-34",
+  "krawczyk_contraction_margin_ratio_upper": "4.936e-21",
+  "algebraic_closure_det_W4_bounded_away_from_zero": true,
+  "algebraic_closure_d1_last_strictly_positive": true,
+  "all_72_order_4_equations_exact_zero": true,
+  "min_active_PQ_lower_bound": "1.585e-3",
+  "min_v_lower_bound": "1.098e-1",
+  "certified_C_lower_bound_exact": "400177295341/2000000000000",
+  "beats_200086_over_1e6": true,
+  "beats_200088_over_1e6": true
+}
